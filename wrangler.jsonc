@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tinymatter",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "tinymatter.app", "custom_domain": true },
+    { "pattern": "www.tinymatter.app", "custom_domain": true }
+  ],
+  "workers_dev": true,
+  "preview_urls": true,
+  "previews": {}
+}

@@ -1,0 +1,11 @@
+{
+  "name": "tinymatter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Front page of tinymatter.app: links to all Tiny Matter apps",
+  "license": "MIT",
+  "scripts": {
+    "build": "node tests/check.cjs",
+    "test": "node tests/check.cjs"
+  }
+}

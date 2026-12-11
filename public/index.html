@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiny Matter · Interactive apps about matter at small scales</title>
+<meta name="description" content="Free, open-source browser apps about matter at small scales: molecules, surfaces, particles, crystals, thin films and microscopy.">
+<link rel="canonical" href="https://tinymatter.app/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/atkinson-hyperlegible-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:title" content="Tiny Matter">
+<meta property="og:description" content="Free, open-source browser apps about matter at small scales.">
+<meta property="og:url" content="https://tinymatter.app/">
+</head>
+<body>
+<div class="wrap">
+
+<header class="top">
+  <a class="brand" href="./" aria-label="Tiny Matter home">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1d4e89"/><circle cx="40" cy="38" r="15" fill="#f7f5f0"/><circle cx="17" cy="22" r="7" fill="#e9a03b"/><circle cx="26" cy="51" r="3.5" fill="#8db8ec"/></svg>
+    Tiny Matter
+  </a>
+  <nav>
+    <a href="#apps">Apps</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <h1>See how matter behaves at small scales</h1>
+  <p>Interactive apps about molecules, surfaces, particles, crystals and thin films. Change a value, watch what happens, and find out why.</p>
+  <ul class="facts">
+    <li>Free and open source</li>
+    <li>Runs in your web browser</li>
+    <li>No account, no tracking</li>
+  </ul>
+</div>
+
+<div class="scale" aria-hidden="true">
+  <div class="ruler">
+    <div class="bar"></div>
+    <div class="tick" style="left:0%"><span>0.1 nm</span></div>
+    <div class="tick" style="left:14.29%"><span>1 nm</span></div>
+    <div class="tick" style="left:28.57%"><span>10 nm</span></div>
+    <div class="tick" style="left:42.86%"><span>100 nm</span></div>
+    <div class="tick" style="left:57.14%"><span>1 µm</span></div>
+    <div class="tick" style="left:71.43%"><span>10 µm</span></div>
+    <div class="tick" style="left:85.71%"><span>100 µm</span></div>
+    <div class="tick" style="left:100%"><span>1 mm</span></div>
+  </div>
+  <div class="zones">
+    <div><b>Molecules</b></div>
+    <div><b>Nanoparticles</b>and thin films</div>
+    <div><b>Colloids</b>and crystals</div>
+    <div><b>Drops</b>and rough surfaces</div>
+  </div>
+</div>
+
+<div id="apps">
+
+<section class="group" aria-labelledby="g1">
+  <h2 id="g1">Molecules and surfaces</h2>
+  <p class="lead">Why molecules attract each other, why liquids have surface tension, and how drops and water films sit on solids.</p>
+  <div class="grid">
+    <a class="card" href="https://the-pull.tinymatter.app/">
+      <img src="img/the-pull.webp" alt="The Pull: lesson menu with interaction energy curves" loading="lazy" width="800" height="500">
+      <div class="body"><h3>The Pull</h3>
+        <p>How do molecules attract each other? Forces between ions, dipoles and molecules, compared with the thermal energy kT.</p>
+        <div class="meta"><span class="tag">English · Deutsch</span><span class="open">Open →</span></div></div>
+    </a>
+    <a class="card" href="https://lets-get-cohesive.tinymatter.app/">
+      <img src="img/lets-get-cohesive.webp" alt="Let's Get Cohesive: choice of starting scenes with simulated drops" loading="lazy" width="800" height="500">
+      <div class="body"><h3>Let’s Get Cohesive</h3>
+        <p>Cohesion, surface tension, surfactants and emulsions in a particle simulation. Record your measurements and export them.</p>
+        <div class="meta"><span class="tag">English · Deutsch</span><span class="open">Open →</span></div></div>
+    </a>
+    <a class="card" href="https://dropwyse.tinymatter.app/">
+      <img src="img/dropwyse.webp" alt="Dropwyse: a water drop on a PTFE surface with its contact angle" loading="lazy" width="800" height="500">
+      <div class="body"><h3>δropwγse</h3>
+        <p>Wetting and contact angles: why drops bead up or spread, and how surface roughness and texture change this.</p>
+        <div class="meta"><span class="tag">English · Deutsch</span><span class="open">Open →</span></div></div>
+    </a>
+    <a class="card" href="https://dewline.tinymatter.app/">
+      <img src="img/dewline.webp" alt="Dewline: 3D view of a porous humidity sensor" loading="lazy" width="800" height="500">
+      <div class="body"><h3>Dewline</h3>
+        <p>Where does water first appear? Capillary condensation in the tiny pores of an optical humidity sensor.</p>
+        <div class="meta"><span class="open">Open →</span></div></div>
+    </a>
+  </div>
+</section>
+
+<section class="group" aria-labelledby="g2">
+  <h2 id="g2">Making crystals, particles and films</h2>
+  <p class="lead">How a new solid forms, what shape a crystal wants to have, and how thin films are grown from a vapour.</p>
+  <div class="grid">
+    <a class="card" href="https://supers-app-turated.tinymatter.app/">
+      <img src="img/supers-app-turated.webp" alt="SupersAPPturated: phase diagram and nucleation simulation" loading="lazy" width="800" height="500">
+      <div class="body"><h3>SupersAPPturated</h3>
+        <p>How a new phase forms from a supersaturated solution: nucleation, growth and Ostwald ripening.</p>
+        <div class="meta"><span class="tag">English · Deutsch</span><span class="open">Open →</span></div></div>
+    </a>
+    <a class="card" href="https://wulffgang.tinymatter.app/">
+      <img src="img/wulffgang.webp" alt="Wulffgang: gamma plot and the Wulff construction" loading="lazy" width="800" height="500">
+      <div class="body"><h3>Wulffγang</h3>
+        <p>Equilibrium crystal shapes from surface energies, and back again, with the Wulff construction in 2D and 3D.</p>
+        <div class="meta"><span class="open">Open →</span></div></div>
+    </a>
+    <a class="card" href="https://film-factory.tinymatter.app/">
+      <img src="img/film-factory.webp" alt="Film Factory: start menu with the Atom Shop and the Reaction Room" loading="lazy" width="800" height="500">
+      <div class="body"><h3>Film Factory</h3>
+        <p>Thin-film deposition: evaporation, sputtering and ion plating (PVD), and chemical vapour deposition and ALD (CVD).</p>
+        <div class="meta"><span class="open">Open →</span></div></div>
+    </a>
+  </div>
+</section>
+
+<section class="group" aria-labelledby="g3">
+  <h2 id="g3">Particles: size, colour and magnetism</h2>
+  <p class="lead">How to describe a powder or a suspension, why small particles have colours, and why tiny magnets lose their memory.</p>
+  <div class="grid">
+    <div class="card soon">
+      <img src="img/qrious.svg" alt="A histogram of particle sizes with a smooth distribution curve" loading="lazy" width="800" height="500">
+      <div class="body"><h3>Qrious</h3>
+        <p>Particle size, shape and size distributions: equivalent diameters, Q and q curves, moments and averages.</p>
+        <div class="meta"><span class="tag">English · Deutsch</span><span class="open">Coming soon</span></div></div>
+    </div>
+    <a class="card" href="https://colour-with-mie.tinymatter.app/">
+      <img src="img/colour-with-mie.webp" alt="Colour with Mie: lesson menu with scattering patterns" loading="lazy" width="800" height="500">
+      <div class="body"><h3>Colour with Mie</h3>
+        <p>Light scattering by small particles and the colours it makes, from Rayleigh and Mie theory to real paints and glasses.</p>
+        <div class="meta"><span class="open">Open →</span></div></div>
+    </a>
+    <a class="card" href="https://nanocompass.tinymatter.app/">
+      <img src="img/nanocompass.webp" alt="Nanocompass: lesson menu from one particle to the ferrocell" loading="lazy" width="800" height="500">
+      <div class="body"><h3>Nanocompass</h3>
+        <p>Superparamagnetic nanoparticles and ferrofluids: from one wandering magnetic moment to the glowing lines of a ferrocell.</p>
+        <div class="meta"><span class="open">Open →</span></div></div>
+    </a>
+  </div>
+</section>
+
+<section class="group" aria-labelledby="g4">
+  <h2 id="g4">Seeing small things</h2>
+  <p class="lead">What an electron microscope really shows, and how to find out what a particle is made of.</p>
+  <div class="grid">
+    <a class="card" href="https://patchy-particle-sem.tinymatter.app/">
+      <img src="img/patchy-particle-sem.webp" alt="Patchy Particle SEM: simulated electron microscope image of patched particles" loading="lazy" width="800" height="500">
+      <div class="body"><h3>Patchy Particle SEM</h3>
+        <p>Simulate scanning electron microscope images of silica cores with metal patches, with a 3D Monte Carlo electron model.</p>
+        <div class="meta"><span class="tag warn">Best on a computer</span><span class="open">Open →</span></div></div>
+    </a>
+    <a class="card" href="https://particle-detective.tinymatter.app/">
+      <img src="img/particle-detective.webp" alt="Particle Detective: start screen with the four questions" loading="lazy" width="800" height="500">
+      <div class="body"><h3>Particle Detective</h3>
+        <p>Identify about 200 nanoparticles of a virtual specimen with the free TEM-view microscope simulator. Earn a star for every right answer.</p>
+        <div class="meta"><span class="tag warn">Computer with mouse</span><span class="open">Open →</span></div></div>
+    </a>
+  </div>
+</section>
+
+</div>
+
+<section class="about" id="about">
+  <h2>About these apps</h2>
+  <p>Each app starts from a question and lets you change the physics yourself. They are made for students, for use in class and for self-study, and for researchers who want to put their results in context.</p>
+  <p>The apps run completely in your web browser. You do not need to install anything or make an account, and nothing you enter is sent to us. Most apps keep working offline once they have loaded.</p>
+  <p>Concept and scientific direction: Prof. Robin N. Klupp Taylor, Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU). The apps are developed with AI assistance. The source code of every app is <a href="https://github.com/rnklupptaylor">on GitHub</a> under the MIT licence.</p>
+</section>
+</main>
+
+<footer>
+  <span>© 2026 Robin N. Klupp Taylor</span>
+  <span><a href="legal.html">Legal notice</a> · <a href="privacy.html">Privacy</a> · <a href="https://github.com/rnklupptaylor/tinymatter">Source code</a></span>
+</footer>
+
+</div>
+</body>
+</html>
