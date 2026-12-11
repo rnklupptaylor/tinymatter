@@ -21,7 +21,8 @@ a{color:var(--accent)}
 
 /* hero */
 .hero{padding:40px 0 18px}
-.hero h1{font-size:clamp(26px,3.2vw,36px);line-height:1.15;margin:26px 0 12px;letter-spacing:-.015em;max-width:30ch}
+.hero h1{font-size:clamp(26px,3.2vw,36px);line-height:1.15;margin:26px 0 12px;letter-spacing:-.015em}
+.hero h1 span{display:block;text-wrap:balance}.hero h1 span+span{color:var(--muted);font-weight:700}
 .hero p{font-size:20px;color:var(--muted);max-width:60ch;margin:0}
 .facts{display:flex;flex-wrap:wrap;gap:10px 22px;margin:22px 0 0;padding:0;list-style:none;color:var(--muted);font-size:16px}
 .facts li::before{content:"✓";color:var(--accent);font-weight:700;margin-right:7px}
