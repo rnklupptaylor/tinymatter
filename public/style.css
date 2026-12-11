@@ -78,11 +78,14 @@ footer a{color:var(--muted)}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
-/* rotating screenshots: 4 per app, 4 s each, CSS only */
+/* rotating screenshots: 4 to 6 per app, 4 s each, CSS only */
+.gal img{position:absolute;inset:0;border:0;opacity:0;animation:galfade4 16s infinite;animation-delay:calc(var(--o,0s) + var(--k,0) * 4s)}
+.gal img:nth-child(1){--k:0;opacity:1}.gal img:nth-child(2){--k:1}.gal img:nth-child(3){--k:2}.gal img:nth-child(4){--k:3}.gal img:nth-child(5){--k:4}.gal img:nth-child(6){--k:5}
+.gal.n5 img{animation-name:galfade5;animation-duration:20s}.gal.n6 img{animation-name:galfade6;animation-duration:24s}
+@keyframes galfade4{0%{opacity:0}4%{opacity:1}25%{opacity:1}29%{opacity:0}100%{opacity:0}}
+@keyframes galfade5{0%{opacity:0}3%{opacity:1}20%{opacity:1}23%{opacity:0}100%{opacity:0}}
+@keyframes galfade6{0%{opacity:0}3%{opacity:1}16.7%{opacity:1}19.7%{opacity:0}100%{opacity:0}}
 .gal{position:relative;aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line);background:#ddd}
-.gal img{position:absolute;inset:0;border:0;opacity:0;animation:galfade 16s infinite;animation-delay:calc(var(--o,0s) + var(--k,0) * 4s)}
-.gal img:nth-child(1){--k:0;opacity:1}.gal img:nth-child(2){--k:1}.gal img:nth-child(3){--k:2}.gal img:nth-child(4){--k:3}
-@keyframes galfade{0%{opacity:0}4%{opacity:1}25%{opacity:1}29%{opacity:0}100%{opacity:0}}
 a.card:hover .gal img{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){.gal img{animation:none;opacity:0}.gal img:first-child{opacity:1}}
 
