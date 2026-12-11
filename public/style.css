@@ -43,7 +43,7 @@ a{color:var(--accent)}
 section.group{padding:38px 0 8px}
 .group h2{font-size:28px;margin:0 0 4px;letter-spacing:-.01em}
 .group .lead{color:var(--muted);margin:0 0 20px;max-width:70ch}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
 
 .card{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);color:inherit;text-decoration:none;transition:transform .15s ease,box-shadow .15s ease,border-color .15s}
 a.card:hover,a.card:focus-visible{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 10px 30px rgba(29,78,137,.18)}
@@ -80,3 +80,39 @@ footer a{color:var(--muted)}
   .top nav a{margin-left:14px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* rotating screenshots: 4 per app, 4 s each, CSS only */
+.gal{position:relative;aspect-ratio:16/10;overflow:hidden;border-bottom:1px solid var(--line);background:#ddd}
+.gal img{position:absolute;inset:0;border:0;opacity:0;animation:galfade 16s infinite;animation-delay:calc(var(--o,0s) + var(--k,0) * 4s)}
+.gal img:nth-child(1){--k:0;opacity:1}.gal img:nth-child(2){--k:1}.gal img:nth-child(3){--k:2}.gal img:nth-child(4){--k:3}
+@keyframes galfade{0%{opacity:0}4%{opacity:1}25%{opacity:1}29%{opacity:0}100%{opacity:0}}
+a.card:hover .gal img{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.gal img{animation:none;opacity:0}.gal img:first-child{opacity:1}}
+.card h3.logo{margin:0;padding:10px 16px;display:flex;align-items:center;min-height:56px;border-bottom:1px solid var(--line)}
+.card h3.logo img{height:34px;width:auto;max-width:100%;border:0;aspect-ratio:auto;background:none;object-fit:contain}
+.card h3.logo span{font-size:26px;color:#1d4e89;letter-spacing:-.01em}
+.card .body{padding-top:14px}
+
+/* per-card colours, gallery offsets, ruler ticks (classes, because the CSP forbids inline styles) */
+.t1{background:#f3f3f0}
+.t2{background:#12111d}
+.t3{background:#101217}
+.t4{background:#04316a}
+.t5{background:#0e4c80}
+.t6{background:#f4f1ea}
+.g1 img{--o:-0.0s}
+.g2 img{--o:-1.3s}
+.g3 img{--o:-2.6s}
+.g4 img{--o:-3.9s}
+.g5 img{--o:-5.2s}
+.g6 img{--o:-6.5s}
+.g7 img{--o:-7.8s}
+.g8 img{--o:-9.1s}
+.tick.k0{left:0%}
+.tick.k1{left:14.29%}
+.tick.k2{left:28.57%}
+.tick.k3{left:42.86%}
+.tick.k4{left:57.14%}
+.tick.k5{left:71.43%}
+.tick.k6{left:85.71%}
+.tick.k7{left:100%}

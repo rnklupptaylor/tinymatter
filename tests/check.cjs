@@ -4,6 +4,7 @@ const pub = path.join(__dirname, "..", "public");
 let bad = 0;
 for (const f of fs.readdirSync(pub).filter(f => f.endsWith(".html"))) {
   const html = fs.readFileSync(path.join(pub, f), "utf8");
+  if (/\sstyle="/.test(html)) { console.error(`${f}: inline style attribute (blocked by the Content-Security-Policy in _headers)`); bad++; }
   for (const [, attr, url] of html.matchAll(/\b(src|href)="([^"]+)"/g)) {
     if (/^(https?:|mailto:|#)/.test(url)) {
       if (attr === "src" || /rel="(stylesheet|preload|icon)"[^>]*href="https?:/.test(html)) { console.error(`${f}: external resource ${url}`); bad++; }
