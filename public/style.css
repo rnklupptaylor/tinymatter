@@ -18,6 +18,7 @@ a{color:var(--accent)}
 .brand img{width:34px;height:34px;display:block}
 .top nav a{color:var(--muted);text-decoration:none;margin-left:22px;font-size:16px}
 .top nav a:hover{color:var(--ink)}
+.top.home{justify-content:flex-end}
 
 /* hero */
 .hero{padding:40px 0 18px}
