@@ -6,9 +6,6 @@
   --accent:#1d4e89; --accent-soft:#e6eef8; --warm:#b5541c;
   --radius:14px; --shadow:0 1px 2px rgba(0,0,0,.05),0 6px 20px rgba(0,0,0,.06);
 }
-@media (prefers-color-scheme:dark){
-  :root{--bg:#121417;--paper:#1b1e23;--ink:#eceae5;--muted:#a3abb5;--line:#2c3038;--accent:#8db8ec;--accent-soft:#1f2b3a;--warm:#e99a68;--shadow:0 1px 2px rgba(0,0,0,.4)}
-}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
@@ -88,18 +85,8 @@ footer a{color:var(--muted)}
 @keyframes galfade{0%{opacity:0}4%{opacity:1}25%{opacity:1}29%{opacity:0}100%{opacity:0}}
 a.card:hover .gal img{animation-play-state:paused}
 @media (prefers-reduced-motion:reduce){.gal img{animation:none;opacity:0}.gal img:first-child{opacity:1}}
-.card h3.logo{margin:0;padding:10px 16px;display:flex;align-items:center;min-height:56px;border-bottom:1px solid var(--line)}
-.card h3.logo img{height:34px;width:auto;max-width:100%;border:0;aspect-ratio:auto;background:none;object-fit:contain}
-.card h3.logo span{font-size:26px;color:#1d4e89;letter-spacing:-.01em}
-.card .body{padding-top:14px}
 
 /* per-card colours, gallery offsets, ruler ticks (classes, because the CSP forbids inline styles) */
-.t1{background:#f3f3f0}
-.t2{background:#12111d}
-.t3{background:#101217}
-.t4{background:#04316a}
-.t5{background:#0e4c80}
-.t6{background:#f4f1ea}
 .g1 img{--o:-0.0s}
 .g2 img{--o:-1.3s}
 .g3 img{--o:-2.6s}
@@ -116,3 +103,14 @@ a.card:hover .gal img{animation-play-state:paused}
 .tick.k5{left:71.43%}
 .tick.k6{left:85.71%}
 .tick.k7{left:100%}
+
+/* app titles as they look in each app, recoloured for white where the app is dark */
+@font-face{font-family:"Syne";font-weight:800;font-style:normal;font-display:swap;src:url(fonts/syne-latin-800-normal.woff2) format("woff2")}
+.card h3.logo{height:34px;display:flex;align-items:center;margin:2px 0 2px}
+.card h3.logo img{height:30px;width:auto;max-width:100%;border:0;aspect-ratio:auto;background:none}
+.lt{white-space:nowrap;line-height:1}
+.lt-drop{font:700 31px "Trebuchet MS","Segoe UI",sans-serif;color:#1c2630}.lt-drop span{color:#3d8796}
+.lt-lgc{font:800 21px Syne,"Trebuchet MS",sans-serif;letter-spacing:-.025em;color:#1b1830}.lt-lgc span{color:#d6249f}
+.lt-sat{font:650 27px system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#04316a}.lt-sat span{font-weight:800;color:#e2702a}
+.lt-wulff{font:700 30px "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;color:#0e4c80}.lt-wulff span{color:#e0a100}
+.lt-q{font:700 30px "Atkinson Hyperlegible",sans-serif;color:#1d4e89}
